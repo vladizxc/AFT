@@ -4,24 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "aee923bb64c07f2f",
+        "id": "f764f9beb29fb96b",
         "type": "tabs",
         "children": [
           {
-            "id": "4963bedb5cc1ecd1",
+            "id": "0024f8e5557cc5d3",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Search Strategy.md",
+                "file": "AFT/Classification of Papers.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Search Strategy"
+              "title": "Classification of Papers"
+            }
+          },
+          {
+            "id": "95fe6c857abd4b4e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Grammar-Based Model Synchronization for Domain-Specific Consistency Management.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Grammar-Based Model Synchronization for Domain-Specific Consistency Management"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -189,29 +204,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "4963bedb5cc1ecd1",
+  "active": "95fe6c857abd4b4e",
   "lastOpenFiles": [
+    "AFT/Search Strategy.md",
+    "Notes/Grammar-Based Model Synchronization for Domain-Specific Consistency Management.md",
+    "Notes/Semantic consistency checking for model transformations.md",
+    "Sources/Semantic_consistency_checking_for_model_transformations.pdf",
+    "Notes/Planning Abstract Consistency Repairs Between Heterogeneous Models.md",
     "AFT/Classification of Papers.md",
-    "Notes/Search Strategy.md",
+    "Sources/Planning Abstract Consistency Repairs.pdf",
+    "Notes/Extending Model to Model Transformation Results from Triple Graph Grammars to Multiple Models.md",
+    "Sources/Extending Model to Model Transformation Results from Triple Graph Grammars to Multiple Models.pdf",
+    "Notes/Extending Triple Graph Grammars to Formalize Complex View Definitions on Families of Models - Long Version.md",
+    "Sources/Extending Triple Graph Grammars to Formalize Complex View Definitions on Families of Models - Long Version.pdf",
+    "Notes/Demanded abstract interpretation.md",
+    "Sources/Demanded abstract interpretation.pdf",
+    "Notes/Breeze graph grammar.md",
+    "Sources/Breeze graph grammar a graph grammar approach for modeling the software architecture of big data-oriented software systems.pdf",
+    "Notes/Declarative Name Binding and Scope Rules.md",
+    "Sources/Declarative Name Binding and Scope Rules.pdf",
+    "Notes/A Language Independent Task Engine for Incremental Name and Type Analysis.md",
+    "Sources/A Language Independent Task Engine for Incremental Name and Type Analysis.pdf",
+    "Notes/Connecting conceptual models using relational reference attribute grammars.md",
+    "Sources/Connecting conceptual models using relational reference attribute grammars.pdf",
+    "Notes/Incremental Evaluation of Reference Attribute Grammars using Dynamic Dependency Tracking.md",
+    "Sources/Incremental Evaluation of Reference Attribute Grammars using Dynamic Dependency Tracking.pdf",
+    "Notes/Remote Attribute Grammars.md",
+    "Notes/Using reified contextual information for safe run-time adaptation of software product lines.md",
+    "Notes/An Introduction To Attribute Grammars.md",
+    "Notes/Schema Compliant Consistency Management via Triple Graph Grammars and Integer Linear Programming (2021).md",
+    "Notes/Variants and Versions Management for Models with Integrated Consistency Preservation (2018).md",
+    "Notes/Consistency Control for Model Versions in Evolving Model-Driven Software Product Lines(2019).md",
+    "Notes/On Preserving Variability Consistency in Multiple Models (2021).md",
+    "Notes/Towards Consistency Preservation for Multi-Domain Variability Modeling (2025).md",
+    "Notes/Incremental Consistency Checking in Delta-oriented UML-Models (2016).md",
     "Notes/RAGs/Reusing Static Analysis across Different Domain-Specific Languages using Reference Attribute Grammars.md",
-    "Sources/2002.06187v1.pdf",
-    "Notes/TGG",
-    "Notes/RAGs",
-    "Notes",
-    "AFT",
-    "Sources",
     "Notes/RAGs/Relational Reference Attribute Grammars.md",
-    "Sources/Relational RAGs.pdf",
     "Notes/RAGs/Reference Attribute Grammars for Metamodel Semantics.md",
-    "Notes/RAGs/Reference Attribute Grammars (RAG).md",
-    "Sources/2000-Hedin-RAGsInformatica-PreliminaryVersion.pdf",
-    "Notes/TGG/Inter-model Consistency Checking Using Triple Graph Grammars and Linear Optimization Techniques (2017).md",
-    "Notes/TGG/Towards a Graph Grammar-Based Approach to Inter-Model Consistency Checks with Traceability Support (2016).md",
-    "Sources/Inter-model_Consistency_Checking_Using_Triple.pdf",
-    "Notes/RAGs/Reference Attribute Grammars as an Incremental Validation Framework for Delta-Based Multi-Model Product Lines.md",
-    "Sources/Towards_a_GG-Based_Approach_to_Inter-Model_Consistency_Checks_With_Traceability.pdf",
-    "Notes/DeltaEcore—A Model-Based Delta LanguageGeneration Framework.md",
-    "Notes/Engineering Delta Modeling Languages.md",
-    "Welcome.md"
+    "Notes/RAGs/Reference Attribute Grammars (RAG).md"
   ]
 }
